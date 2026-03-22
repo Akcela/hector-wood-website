@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Hector Wood</title>
+  <meta name="description" content="About Hector Wood — poet, UEA graduate, and author of the debut collection Boudica.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-name">Hector Wood</a>
+    <button class="nav-toggle" aria-label="Menu" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="boudica.html">Boudica</a></li>
+      <!-- <li><a href="blog.html">Notes</a></li> -->
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-header-bg" style="background-image: url('images/landscape-woodland.png');"></div>
+    <div class="page-header-overlay"></div>
+    <div class="page-header-content container">
+      <p class="page-eyebrow">The Poet</p>
+      <h1 class="page-title">About<br><em>Hector Wood</em></h1>
+    </div>
+  </div>
+
+  <!-- ABOUT BODY -->
+  <section class="section">
+    <div class="container">
+      <div class="about-body">
+
+        <figure class="about-portrait fade-in">
+          <img src="images/headshot.jpg" alt="Hector Wood">
+          <figcaption>Hector Wood — Norwich, 2026</figcaption>
+        </figure>
+
+        <div class="about-text fade-in">
+          <h2>Poet, Norwich</h2>
+
+          <p class="drop-cap">
+            Hector Wood is a 23-year-old poet based in Norwich, a graduate of 
+            UEA's prestigious MA Creative Writing (Poetry) programme. His work 
+            explores the Iceni landscape of East Anglia, from Venta Icenorum to 
+            Snettisham — connecting ancient Britain to the present tense.
+          </p>
+
+          <p>
+            His debut collection <em>Boudica</em> (2026) follows the chronology 
+            of the great Iceni uprising, retold through voices as intimate as they 
+            are epic. The collection blends ancient narrative with close 
+            observation of the East Anglian landscape — marshland, woodland, 
+            the wide skies of Norfolk — and closes with a reflective 
+            <em>Aftermath</em> section that asks what it means to carry 
+            these stories into the present.
+          </p>
+
+          <div class="gold-rule"><span>&#10022;</span></div>
+
+          <h2>The Work</h2>
+
+          <p>
+            Hector's poetry is literary and experimental, rooted in place and 
+            in the deep archaeology of landscape. He is interested in the 
+            intersection between history and ecology, in the way that particular 
+            ground still holds the memory of what happened on it. The Iceni 
+            heartland — Thetford, Caistor St Edmund, the waterways and marshes 
+            of Norfolk — is not merely a backdrop to his poems but their 
+            active subject.
+          </p>
+
+          <p>
+            His film and video work — atmospheric readings filmed in the 
+            East Anglian landscapes that inspired the collection — extends 
+            the poetry into a cinematic idiom, and forms a growing body of 
+            work for YouTube and social media.
+          </p>
+
+          <div class="gold-rule"><span>&#10022;</span></div>
+
+          <h2>Education & Recognition</h2>
+
+          <p>
+            Hector holds an MA in Creative Writing (Poetry) from the 
+            University of East Anglia, one of the world's leading creative 
+            writing programmes. His work has been published in the UEA's 
+            <em>New Writing</em>. He is currently developing new poems 
+            alongside the promotion of his debut collection.
+          </p>
+
+          <p>
+            He reads regularly in Norwich and East Anglia, and is available 
+            for readings, events, and school and community workshops.
+          </p>
+
+          <div style="margin-top: 2.5rem; display:flex; gap: 1rem; flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-gold">Get in Touch</a>
+            <a href="boudica.html" class="btn btn-outline">About the Collection</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LANDSCAPE BAND -->
+  <div class="landscape-band">
+    <img src="images/landscape-field.png" alt="East Anglian landscape">
+    <div class="landscape-band-overlay">
+      <blockquote class="landscape-band-quote">
+        The Iceni heartland —<br>where the poems were walked into being.
+      </blockquote>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-name">Hector Wood</p>
+    <p class="footer-tagline">Poet — Norwich, East Anglia</p>
+    <ul class="footer-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="boudica.html">Boudica</a></li>
+      <!-- <li><a href="blog.html">Notes</a></li> -->
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Hector Wood. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('nav-menu').classList.toggle('open');
+    }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>

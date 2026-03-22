@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hector Wood — Poet</title>
+  <meta name="description" content="Hector Wood is a poet based in Norwich. His debut collection Boudica is available now.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <a href="index.html" class="nav-name">Hector Wood</a>
+    <button class="nav-toggle" aria-label="Menu" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="nav-menu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="boudica.html">Boudica</a></li>
+      <!-- <li><a href="blog.html">Notes</a></li> -->
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow" style="color: white; font-weight: 600; letter-spacing: 0.2em;">Debut Collection — Available Now</p>
+      <h1 class="hero-title">Hector<br>Wood</h1>
+      <p class="hero-tagline">Poet. Norwich, East Anglia.<br>
+        Poetry that connects the ancient world to the present.</p>
+      <a href="boudica.html" class="hero-cta">
+        Discover <em>Boudica</em> &rarr;
+      </a>
+    </div>
+
+  </section>
+
+  <!-- ===== INTRO ===== -->
+  <section class="home-intro">
+    <div class="container">
+      <div class="home-intro-grid">
+        <div class="home-intro-text fade-in">
+          <h2>Ancient voices.<br>Contemporary ground.</h2>
+          <p>
+            Hector Wood is a poet whose work explores the Iceni marshes of East
+            Anglia, from Venta Icenorum to Snettisham — connecting ancient Britain
+            to the present tense.
+          </p>
+          <p>
+            A graduate of UEA's MA Creative Writing (Poetry) programme, 
+            his debut collection <em>Boudica</em> follows the chronology 
+            of the great revolt, told through the eyes of those who lived it.
+          </p>
+          <div style="margin-top: 2rem;">
+            <a href="about.html" class="btn btn-outline">About Hector</a>
+          </div>
+        </div>
+        <div class="home-intro-image fade-in">
+          <img src="images/headshot.jpg" alt="Hector Wood, poet">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LANDSCAPE QUOTE BAND ===== -->
+  <div class="landscape-band">
+    <img src="images/landscape-marsh.png" alt="Norfolk marshland">
+    <div class="landscape-band-overlay">
+      <blockquote class="landscape-band-quote">
+        "The spiritual power of the old gods has never felt closer…"
+      </blockquote>
+    </div>
+  </div>
+
+  <!-- ===== BOOK TEASER ===== -->
+  <section class="book-teaser">
+    <div class="container">
+      <div class="book-teaser-grid fade-in">
+        <div class="book-teaser-cover">
+          <a href="boudica.html">
+            <img src="images/book-mockup.jpg" alt="Boudica by Hector Wood — book cover">
+          </a>
+        </div>
+        <div class="book-teaser-text">
+          <div class="gold-rule"><span>&#10022;</span></div>
+          <p class="subtitle cinzel" style="font-size:0.72rem; letter-spacing:0.25em;">Debut Collection</p>
+          <h2>Boudica</h2>
+          <p class="subtitle">A First Collection — Hector Wood</p>
+          <p>
+            Through an exhilarating series of poems, Boudica's revolt is 
+            retold through the eyes of those who lived it. The Iceni culture, 
+            ritual practices and everyday life are captured in firsthand accounts, 
+            setting the stage for an epic journey through ancient Britain.
+          </p>
+          <p>
+            <em>Boudica</em> blends ancient narrative with contemporary 
+            landscape poems and a reflective <em>Aftermath</em> section — 
+            a debut of striking ambition and lyrical precision.
+          </p>
+          <div style="margin-top: 2.5rem; display:flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="boudica.html" class="btn btn-gold">About the Book</a>
+            <a href="https://amzn.eu/d/00DXJAJi" target="_blank" rel="noopener" class="btn btn-outline">Buy on Amazon &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LANDSCAPE GALLERY STRIP ===== -->
+  <div style="display:grid; grid-template-columns: repeat(3, 1fr); height: 260px; overflow:hidden;" class="fade-in">
+    <div style="overflow:hidden;">
+      <img src="images/landscape-woodland.png" alt="Norfolk woodland" 
+           style="width:100%;height:260px;object-fit:cover;filter:saturate(0.7) brightness(0.75);">
+    </div>
+    <div style="overflow:hidden;">
+      <img src="images/landscape-wetland.png" alt="Norfolk wetlands" 
+           style="width:100%;height:260px;object-fit:cover;filter:saturate(0.7) brightness(0.75);">
+    </div>
+    <div style="overflow:hidden;">
+      <img src="images/landscape-field.png" alt="Norfolk landscape" 
+           style="width:100%;height:260px;object-fit:cover;filter:saturate(0.7) brightness(0.75);">
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p class="footer-name">Hector Wood</p>
+    <p class="footer-tagline">Poet — Norwich, East Anglia</p>
+    <ul class="footer-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="boudica.html">Boudica</a></li>
+      <!-- <li><a href="blog.html">Notes</a></li> -->
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Hector Wood. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Nav toggle
+    function toggleNav() {
+      document.getElementById('nav-menu').classList.toggle('open');
+    }
+
+    // Hero image load animation
+    window.addEventListener('load', () => {
+      document.getElementById('heroBg').style.backgroundImage = "url('images/landscape-marsh.png')";
+      setTimeout(() => document.getElementById('heroBg').classList.add('loaded'), 100);
+    });
+
+    // Scroll-triggered fade-ins
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>

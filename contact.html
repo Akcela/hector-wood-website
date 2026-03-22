@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Hector Wood</title>
+  <meta name="description" content="Get in touch with Hector Wood — for readings, events, press, and enquiries.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-name">Hector Wood</a>
+    <button class="nav-toggle" aria-label="Menu" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="boudica.html">Boudica</a></li>
+      <!-- <li><a href="blog.html">Notes</a></li> -->
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-header-bg" style="background-image: url('images/landscape-wetland.png');"></div>
+    <div class="page-header-overlay"></div>
+    <div class="page-header-content container">
+      <p class="page-eyebrow">Get in Touch</p>
+      <h1 class="page-title">Contact</h1>
+    </div>
+  </div>
+
+  <!-- CONTACT BODY -->
+  <section class="section">
+    <div class="container-narrow">
+
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <p style="font-size: 1.1rem; font-style: italic; color: var(--text-light); line-height: 1.85;">
+          Hector is available for readings, festival appearances, 
+          school and community workshops, and press enquiries. 
+          For bookshop and museum stockist enquiries about <em>Boudica</em>, 
+          please get in touch directly.
+        </p>
+      </div>
+
+      <div>
+        <div class="contact-links">
+
+          <div class="contact-link-item">
+            <span class="link-label">Email</span>
+            <a id="email-link" href="#" style="color:var(--text-light);">h3ctorwood@gmail.com</a>
+          </div>
+
+          <div class="contact-link-item">
+            <span class="link-label">Instagram</span>
+            <a href="https://www.instagram.com/hector__wood" target="_blank" rel="noopener" style="color:var(--text-light);">
+              @hector__wood
+            </a>
+          </div>
+
+          <div class="contact-link-item">
+            <span class="link-label">YouTube</span>
+            <a href="https://www.youtube.com/@hectorwood" target="_blank" rel="noopener" style="color:var(--text-light);">
+              Hector Wood
+            </a>
+          </div>
+
+          <div class="contact-link-item">
+            <span class="link-label">Based</span>
+            <span>Norwich, Norfolk, East Anglia</span>
+          </div>
+
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 4rem;">
+        <a id="email-btn" href="#" class="btn btn-gold">
+          Send an Email
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-name">Hector Wood</p>
+    <p class="footer-tagline">Poet — Norwich, East Anglia</p>
+    <ul class="footer-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="boudica.html">Boudica</a></li>
+      <!-- <li><a href="blog.html">Notes</a></li> -->
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Hector Wood. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('nav-menu').classList.toggle('open');
+    }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // Assemble email at runtime to avoid scraping
+    const u = 'h3ctorwood';
+    const d = 'gmail.com';
+    const href = 'mailto:' + u + '@' + d;
+    document.getElementById('email-link').href = href;
+    document.getElementById('email-btn').href = href;
+  </script>
+
+</body>
+</html>

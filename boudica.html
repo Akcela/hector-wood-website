@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boudica — Hector Wood</title>
+  <meta name="description" content="Boudica: A First Collection by Hector Wood. Available now on Amazon.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-name">Hector Wood</a>
+    <button class="nav-toggle" aria-label="Menu" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="boudica.html" class="active">Boudica</a></li>
+      <!-- <li><a href="blog.html">Notes</a></li> -->
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-header-bg" style="background-image: url('images/landscape-marsh.png');"></div>
+    <div class="page-header-overlay"></div>
+    <div class="page-header-content container">
+      <p class="page-eyebrow">Debut Collection</p>
+      <h1 class="page-title"><em>Boudica</em></h1>
+    </div>
+  </div>
+
+  <!-- BOOK SHOWCASE -->
+  <section class="section">
+    <div class="container">
+      <div class="book-showcase">
+
+        <div class="book-cover-large fade-in">
+          <img src="images/book-mockup.jpg" alt="Boudica by Hector Wood">
+        </div>
+
+        <div class="book-details fade-in">
+          <p class="author-name cinzel">Hector Wood</p>
+          <h2>Boudica</h2>
+          <p style="font-family:'Cormorant Garamond',serif; font-style:italic; color:var(--gold); font-size:1.05rem; margin-bottom:1.75rem;">
+            A First Collection
+          </p>
+
+          <p>
+            Through an exhilarating series of poems, Boudica's revolt is 
+            retold through the eyes of those who lived it. The Iceni culture, 
+            ritual practices and everyday life are captured in firsthand accounts, 
+            setting the stage for an epic journey through ancient Britain. 
+            The spiritual power of the old gods has never felt closer.
+          </p>
+
+          <p>
+            <em>Boudica</em> moves across three movements: an immersion in 
+            Iceni daily life and belief, the violence and ferocity of the 
+            uprising itself, and a reflective <em>Aftermath</em> — 
+            poems that ask what it means to stand in this landscape now 
+            and carry these voices forward.
+          </p>
+
+          <p>
+            The collection blends ancient narrative with contemporary landscape 
+            writing, finding in the broads, marshes, and ancient woodlands 
+            of East Anglia a living archaeology — a terrain where the 
+            past has never fully receded.
+          </p>
+
+          <div class="book-meta">
+            <div class="book-meta-item">
+              <p class="label">Published</p>
+              <p class="value">2026</p>
+            </div>
+            <div class="book-meta-item">
+              <p class="label">Pages</p>
+              <p class="value">72</p>
+            </div>
+            <div class="book-meta-item">
+              <p class="label">Poems</p>
+              <p class="value">c. 20</p>
+            </div>
+            <div class="book-meta-item">
+              <p class="label">Price</p>
+              <p class="value">£7.99</p>
+            </div>
+          </div>
+
+          <div class="buy-options">
+            <a href="https://amzn.eu/d/00DXJAJi" target="_blank" rel="noopener" class="buy-link">
+              <span class="retailer">Buy on Amazon</span>
+              <span class="price">£7.99 — Paperback</span>
+            </a>
+            <!-- Add more retailers here as they come -->
+          </div>
+
+          <div class="gold-rule" style="margin-top: 3rem;"><span>&#10022;</span></div>
+
+          <h2 style="font-size:1.6rem; margin-bottom:1rem;">About the Collection</h2>
+
+          <p>
+            The collection has deep roots in East Anglian history and in Hector's 
+            immersion in the landscape of Norfolk — walking the Iceni heartland 
+            around Thetford, Caistor St Edmund, and the coastal marshes that 
+            Boudica's people would have known.
+          </p>
+
+          <p>
+            The style is literary and experimental, drawing on classical form 
+            while pressing it into unexpected shapes. These are not antique
+            poems. They are voices — living, breathing, alive.
+          </p>
+
+          <div style="margin-top: 2rem;">
+            <a href="contact.html" class="btn btn-outline">Enquire about readings &rarr;</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-name">Hector Wood</p>
+    <p class="footer-tagline">Poet — Norwich, East Anglia</p>
+    <ul class="footer-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="boudica.html">Boudica</a></li>
+      <!-- <li><a href="blog.html">Notes</a></li> -->
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Hector Wood. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('nav-menu').classList.toggle('open');
+    }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
